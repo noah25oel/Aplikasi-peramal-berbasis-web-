@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shiohoki.com - Panduan Keberuntungan Zodiak Tiongkok Anda</title>
+    <link rel="stylesheet" href="script.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1 class="logo-text">Shiohoki.com <i class="fas fa-dragon"></i></h1>
+        <p class="tagline">Di mana Takdir Bertemu Kejelasan.</p>
+    </header>
+
+    <main class="container">
+        <section class="hero" style="background-image: url('images/unsplash-zodiac-placeholder.jpg');">
+            <h2 class="hero-title">Melihat peluang?</h2>
+            <p class="hero-text">Ungkapkan kebijaksanaan kuno Zodiak Tionghoa. Temukan kejelasan dan jalan hidup yang selaras dengan Shio Anda.</p>
+        </section>
+
+        <section class="fortune-teller">
+            <h2 class="section-title"><i class="fas fa-hand-sparkles"></i> Ungkapkan Jalanmu</h2>
+            <form id="shio-form" class="shio-form">
+                <div class="input-group">
+                    <label for="shio-select">**Pilih Shio anda:**</label>
+                    <select id="shio-select" required>
+                        <option value="">-- Choose your Shio --</option>
+                        <option value="Rat">Tikus (鼠 - Shǔ)</option>
+                        <option value="Ox">Kerbau (牛 - Niú)</option>
+                        <option value="Tiger">Macan (虎 - Hǔ)</option>
+                        <option value="Rabbit">Kelinci (兔 - Tù)</option>
+                        <option value="Dragon">Naga (龍 - Lóng)</option>
+                        <option value="Snake">Ular  (蛇 - Shé)</option>
+                        <option value="Horse">Kuda (馬 - Mǎ)</option>
+                        <option value="Goat">Kambing (羊 - Yáng)</option>
+                        <option value="Monkey">Monyet (猴 - Hóu)</option>
+                        <option value="Rooster">Ayam (雞 - Jī)</option>
+                        <option value="Dog">Anjing (狗 - Gǒu)</option>
+                        <option value="Pig">Babi (豬 - Zhū)</option>
+                    </select>
+                </div>
+                <button type="submit" id="get-fortune-desktop">**Temukan keberuntungan mu** <i class="fas fa-magic"></i></button>
+            </form>
+
+            <div id="fortune-result" class="result-box hidden">
+                <h3 id="result-shio"></h3>
+                <div class="result-content">
+                    <p id="result-desc"></p>
+                    <p class="life-path">**Life Path Guidance:** <span id="result-path"></span></p>
+                    <p class="compatibility">**Most Compatible With:** <span id="result-compat"></span></p>
+                </div>
+                <button id="reset-button" class="reset-btn">Ulang lagi</button>
+            </div>
+        </section>
+    </main>
+
+    <button class="mobile-fixed-btn" id="look-now-mobile">
+        <i class="fas fa-eye"></i> **Lihat Sekarang**
+    </button>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Shiohoki.com. All Rights Reserved. For Spiritual Guidance Only.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
